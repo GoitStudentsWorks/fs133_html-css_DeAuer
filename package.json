@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/html-project-09/",
+    "build": "vite build --base=/fs133_html-css_DeAuer/",
     "preview": "vite preview"
   },
   "devDependencies": {
